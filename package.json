@@ -1,0 +1,30 @@
+{
+  "name": "calculadora-combustivel-v3",
+  "version": "3.0.0",
+  "description": "Servidor MCP para calcular qual combustivel abastecer - OpenAI Apps SDK Compliant",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "format": "biome format --write",
+    "lint": "biome lint --apply",
+    "lint:fix": "biome lint --fix",
+    "start": "wrangler dev",
+    "cf-typegen": "wrangler types",
+    "type-check": "tsc --noEmit",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage"
+  },
+  "dependencies": {
+    "agents": "^0.2.29",
+    "ai": "^5.0.116",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.8",
+    "@cloudflare/vitest-pool-workers": "^0.5.0",
+    "typescript": "5.9.3",
+    "vitest": "^2.1.8",
+    "wrangler": "^4.52.1"
+  }
+}
